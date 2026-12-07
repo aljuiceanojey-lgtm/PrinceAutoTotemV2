@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "prince_auto_totem",
+  "version": "${version}",
+  "name": "Prince Auto Totem V2",
+  "description": "Prince's Fabric utility mod.",
+  "authors": ["Prince"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "prince.autototem.PrinceAutoTotemClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "owo": "*"
+  }
+}
